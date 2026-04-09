@@ -1,0 +1,6 @@
+snapshot_date,sku,warehouse,on_hand_qty,reserved_qty,inbound_qty
+2026-04-01,SKU001,WH1,95,10,30
+2026-04-01,SKU002,WH1,40,5,0
+2026-04-01,SKU003,WH1,180,20,50
+2026-04-01,SKU004,WH1,220,10,0
+2026-04-01,SKU005,WH1,300,15,100

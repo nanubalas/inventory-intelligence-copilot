@@ -1,0 +1,4 @@
+supplier_id,supplier_name,country,default_lead_time_days
+SUP01,Stride Sourcing Ltd,China,14
+SUP02,Core Apparel Partners,India,10
+SUP03,Hydro Goods BV,Netherlands,7

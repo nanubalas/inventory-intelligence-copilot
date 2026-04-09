@@ -1,0 +1,5 @@
+po_id,sku,supplier_id,order_date,expected_receipt_date,ordered_qty,received_qty,status
+PO1001,SKU001,SUP01,2026-03-20,2026-04-05,100,20,partial
+PO1002,SKU002,SUP01,2026-03-22,2026-04-04,80,0,delayed
+PO1003,SKU003,SUP02,2026-03-25,2026-04-03,150,50,partial
+PO1004,SKU005,SUP03,2026-03-26,2026-04-02,200,200,received

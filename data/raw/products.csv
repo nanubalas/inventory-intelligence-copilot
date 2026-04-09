@@ -1,0 +1,6 @@
+sku,product_name,category,brand,supplier_id,unit_cost,unit_price,lead_time_days
+SKU001,Running Shoe A,Shoes,StrideX,SUP01,22.50,59.99,14
+SKU002,Running Shoe B,Shoes,StrideX,SUP01,25.00,64.99,14
+SKU003,Gym T-Shirt,Tops,CoreFit,SUP02,6.50,19.99,10
+SKU004,Training Shorts,Bottoms,CoreFit,SUP02,8.00,24.99,10
+SKU005,Water Bottle,Accessories,HydroGo,SUP03,3.00,11.99,7

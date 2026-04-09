@@ -1,0 +1,6 @@
+sku,product_name,warehouse,available_stock,avg_daily_sales,forecast_7d,forecast_14d,forecast_30d,days_of_cover,lead_time_days,reorder_point,stockout_risk,overstock_flag,replenishment_priority
+SKU001,Running Shoe A,WH1,85,12.0,84.0,168.0,360.0,7.083333333333333,14,168.0,High,No,Urgent
+SKU002,Running Shoe B,WH1,35,9.0,63.0,126.0,270.0,3.888888888888889,14,126.0,High,No,Urgent
+SKU003,Gym T-Shirt,WH1,160,18.0,126.0,252.0,540.0,8.88888888888889,10,180.0,High,No,Urgent
+SKU004,Training Shorts,WH1,210,10.0,70.0,140.0,300.0,21.0,10,100.0,Low,No,Monitor
+SKU005,Water Bottle,WH1,285,14.0,98.0,196.0,420.0,20.357142857142858,7,98.0,Low,No,Monitor
